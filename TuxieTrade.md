@@ -2,7 +2,7 @@
 ### 0.1.2-alpha
 ---
 
-## 1 Brewing
+## 1x Brewing
 |[Potions](https://minecraft.wiki/w/Potion#Effect_potions)|
 |-|
 |[Fire Resistance](https://minecraft.wiki/w/Fire_Resistance) Potion|
@@ -32,7 +32,7 @@
 |[Glowstone Dust](https://minecraft.wiki/w/Glowstone_Dust)|
 |[Fermented Spider Eye](https://minecraft.wiki/w/Fermented_Spider_Eye)|
 
-## 1 Renewable
+## 1x Renewable
 |[Logs](https://minecraft.wiki/w/Log)|
 |-|
 |[Acacia Log](https://minecraft.wiki/w/Acacia)|
@@ -56,7 +56,7 @@
 |-|
 |[Gunpowder](https://minecraft.wiki/w/Gunpowder)|
 
-## 2 Non-renewables
+## 2x Non-renewables
 |[Corals](https://minecraft.wiki/w/Coral)|
 |-|
 |[Brain Coral Block](https://minecraft.wiki/w/Coral_Block#Brain)|
@@ -75,7 +75,7 @@
 |-|
 |[Pointed Dripstne](https://minecraft.wiki/w/Pointed_Dripstone)|
 
-## 1 Animal product
+## 1x Animal product
 |Animal Products|
 |-|
 |[Bucket of Tropical Fish](https://minecraft.wiki/w/Bucket_of_Tropical_Fish)|
@@ -84,7 +84,7 @@
 |[Bucket of Salmon](https://minecraft.wiki/w/Bucket_of_Salmon)|
 |[Nautilus Shell](https://minecraft.wiki/w/Nautilus_Shell)|
 
-## 1 [Plant](https://minecraft.wiki/w/Plant) product
+## 1x [Plant](https://minecraft.wiki/w/Plant) product
 |Plants|
 |-|
 |[Sea Pickle](https://minecraft.wiki/w/Sea_Pickle)|
@@ -138,7 +138,7 @@
 |[Lily Pad](https://minecraft.wiki/w/Lily_Pad)|
 |[Small Dripleaf](https://minecraft.wiki/w/Small_Dripleaf)|
 
-## 1 Dye
+## 1x Dye
 |[Dyes](https://minecraft.wiki/w/Dye)|
 |-|
 |[White Dye](https://minecraft.wiki/w/White_Dye)|
@@ -158,7 +158,7 @@
 |[Magenta Dye](https://minecraft.wiki/w/Magenta_Dye)|
 |[Pink Dye](https://minecraft.wiki/w/Pink_Dye)|
 
-## 1 Passive [spawn-egg](https://minecraft.wiki/w/Spawn_Egg)
+## 1x Passive [spawn-egg](https://minecraft.wiki/w/Spawn_Egg)
 |Passive Spawn-Egg|
 |-|
 |[Allay](https://minecraft.wiki/w/Allay)|
@@ -194,7 +194,7 @@
 |[Villager](https://minecraft.wiki/w/Villager)|
 |[Zombie Horse](https://minecraft.wiki/w/Zombie_Horse)|
 
-## 1 Neutral [spawn-egg](https://minecraft.wiki/w/Spawn_Egg#List_of_spawn_eggs)
+## 1x Neutral [spawn-egg](https://minecraft.wiki/w/Spawn_Egg#List_of_spawn_eggs)
 |Neutral Spawn-Egg|
 |-|
 |[Bee](https://minecraft.wiki/w/Bee)|
@@ -214,7 +214,7 @@
 |[Wolf](https://minecraft.wiki/w/Wolf)|
 |[Zombified Piglin](https://minecraft.wiki/w/Zombified_Piglin)|
 
-## 1 Hostile [spawn-egg](https://minecraft.wiki/w/Spawn_Egg#List_of_spawn_eggs)
+## 1x Hostile [spawn-egg](https://minecraft.wiki/w/Spawn_Egg#List_of_spawn_eggs)
 |Hostile Spawn-Egg|
 |-|
 |[Blaze](https://minecraft.wiki/w/Blaze)|
