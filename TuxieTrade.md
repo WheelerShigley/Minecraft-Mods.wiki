@@ -6,11 +6,23 @@
 |[Potions](https://minecraft.wiki/w/Potion#Effect_potions)|
 |-|
 |[Fire Resistance](https://minecraft.wiki/w/Fire_Resistance) Potion|
-|[](https://minecraft.wiki/w/) Potion|
-|[](https://minecraft.wiki/w/) Potion|
-|[](https://minecraft.wiki/w/) Potion|
-|[](https://minecraft.wiki/w/) Potion|
-|[](https://minecraft.wiki/w/) Potion|
+|[Harming](https://minecraft.wiki/w/Harming) Potion|
+|[Healing](https://minecraft.wiki/w/Healing) Potion|
+|[Infested](https://minecraft.wiki/w/Infested) Potion|
+|[Invisibility](https://minecraft.wiki/w/Invisibility) Potion|
+|[Leaping](https://minecraft.wiki/w/Leaping) Potion|
+|[Night Vision](https://minecraft.wiki/w/Night_Vision) Potion|
+|[Oozing](https://minecraft.wiki/w/Oozing) Potion|
+|[Poison](https://minecraft.wiki/w/Poison) Potion|
+|[Regeneration](https://minecraft.wiki/w/Regeneration) Potion|
+|[Slowness](https://minecraft.wiki/w/Slowness) Potion|
+|[Slow Falling](https://minecraft.wiki/w/Slow_Falling) Potion|
+|[Swiftness](https://minecraft.wiki/w/Swiftness) Potion|
+|[Turtle Master](https://minecraft.wiki/w/Turtle_Master) Potion|
+|[Water Breathing](https://minecraft.wiki/w/Water_Breathing) Potion|
+|[Weakness](https://minecraft.wiki/w/Weakness) Potion|
+|[Weaving](https://minecraft.wiki/w/Weaving) Potion|
+|[Wind Charged](https://minecraft.wiki/w/Wind_Charged) Potion|
 
 |Ingredients|
 |-|
